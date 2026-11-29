@@ -33,3 +33,7 @@ obj-y				+= ti/
 obj-$(CONFIG_ARCH_U8500)	+= ux500/
 obj-$(CONFIG_PLAT_VERSATILE)	+= versatile/
 obj-y				+= xilinx/
+
+#ifdef MI_FEATURE_BOOT
+obj-y += xiaomi/boot/
+#endif /* MI_FEATURE_BOOT */
