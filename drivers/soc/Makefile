@@ -37,3 +37,5 @@ obj-y				+= xilinx/
 #ifdef MI_FEATURE_BOOT
 obj-y += xiaomi/boot/
 #endif /* MI_FEATURE_BOOT */
+
+obj-y     += xiaomi/storage/

@@ -40,4 +40,6 @@ source "kernel/xiaomi_cpu/binder_prio/Kconfig"
 source "kernel/xiaomi_cpu/thermal/mi_thermal/Kconfig"
 #endif /* MI_THERMAL_INTERFACE */
 
+source "drivers/soc/xiaomi/storage/Kconfig"
+
 endmenu
