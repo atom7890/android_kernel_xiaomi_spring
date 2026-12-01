@@ -961,7 +961,7 @@ static int xm_smart_chg_check_panel(void)
     }
 
     if (!prim_panel) {
-        xm_err_once("panel not registered yet, no screen-state notifier\n");
+        xm_err("panel not registered yet, no screen-state notifier\n");
         return -EPROBE_DEFER;
     }
 
